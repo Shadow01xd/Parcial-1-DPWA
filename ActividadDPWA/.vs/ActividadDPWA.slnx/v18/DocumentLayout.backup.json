@@ -1,0 +1,205 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mahh3\\source\\repos\\ActividadDPWA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A59B4D0E-4CFA-1EBD-B8CC-8BFC59A25775}|ActividadDPWA\\ActividadDPWA.csproj|c:\\users\\mahh3\\source\\repos\\actividaddpwa\\actividaddpwa\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A59B4D0E-4CFA-1EBD-B8CC-8BFC59A25775}|ActividadDPWA\\ActividadDPWA.csproj|solutionrelative:actividaddpwa\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A59B4D0E-4CFA-1EBD-B8CC-8BFC59A25775}|ActividadDPWA\\ActividadDPWA.csproj|c:\\users\\mahh3\\source\\repos\\actividaddpwa\\actividaddpwa\\models\\sucursal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A59B4D0E-4CFA-1EBD-B8CC-8BFC59A25775}|ActividadDPWA\\ActividadDPWA.csproj|solutionrelative:actividaddpwa\\models\\sucursal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A59B4D0E-4CFA-1EBD-B8CC-8BFC59A25775}|ActividadDPWA\\ActividadDPWA.csproj|c:\\users\\mahh3\\source\\repos\\actividaddpwa\\actividaddpwa\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A59B4D0E-4CFA-1EBD-B8CC-8BFC59A25775}|ActividadDPWA\\ActividadDPWA.csproj|solutionrelative:actividaddpwa\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A59B4D0E-4CFA-1EBD-B8CC-8BFC59A25775}|ActividadDPWA\\ActividadDPWA.csproj|c:\\users\\mahh3\\source\\repos\\actividaddpwa\\actividaddpwa\\models\\paquete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A59B4D0E-4CFA-1EBD-B8CC-8BFC59A25775}|ActividadDPWA\\ActividadDPWA.csproj|solutionrelative:actividaddpwa\\models\\paquete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A59B4D0E-4CFA-1EBD-B8CC-8BFC59A25775}|ActividadDPWA\\ActividadDPWA.csproj|c:\\users\\mahh3\\source\\repos\\actividaddpwa\\actividaddpwa\\models\\estadoenvio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A59B4D0E-4CFA-1EBD-B8CC-8BFC59A25775}|ActividadDPWA\\ActividadDPWA.csproj|solutionrelative:actividaddpwa\\models\\estadoenvio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A59B4D0E-4CFA-1EBD-B8CC-8BFC59A25775}|ActividadDPWA\\ActividadDPWA.csproj|c:\\users\\mahh3\\source\\repos\\actividaddpwa\\actividaddpwa\\models\\envio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A59B4D0E-4CFA-1EBD-B8CC-8BFC59A25775}|ActividadDPWA\\ActividadDPWA.csproj|solutionrelative:actividaddpwa\\models\\envio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A59B4D0E-4CFA-1EBD-B8CC-8BFC59A25775}|ActividadDPWA\\ActividadDPWA.csproj|c:\\users\\mahh3\\source\\repos\\actividaddpwa\\actividaddpwa\\models\\destinatario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A59B4D0E-4CFA-1EBD-B8CC-8BFC59A25775}|ActividadDPWA\\ActividadDPWA.csproj|solutionrelative:actividaddpwa\\models\\destinatario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A59B4D0E-4CFA-1EBD-B8CC-8BFC59A25775}|ActividadDPWA\\ActividadDPWA.csproj|c:\\users\\mahh3\\source\\repos\\actividaddpwa\\actividaddpwa\\models\\cobro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A59B4D0E-4CFA-1EBD-B8CC-8BFC59A25775}|ActividadDPWA\\ActividadDPWA.csproj|solutionrelative:actividaddpwa\\models\\cobro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A59B4D0E-4CFA-1EBD-B8CC-8BFC59A25775}|ActividadDPWA\\ActividadDPWA.csproj|c:\\users\\mahh3\\source\\repos\\actividaddpwa\\actividaddpwa\\models\\auditoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A59B4D0E-4CFA-1EBD-B8CC-8BFC59A25775}|ActividadDPWA\\ActividadDPWA.csproj|solutionrelative:actividaddpwa\\models\\auditoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A59B4D0E-4CFA-1EBD-B8CC-8BFC59A25775}|ActividadDPWA\\ActividadDPWA.csproj|c:\\users\\mahh3\\source\\repos\\actividaddpwa\\actividaddpwa\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A59B4D0E-4CFA-1EBD-B8CC-8BFC59A25775}|ActividadDPWA\\ActividadDPWA.csproj|solutionrelative:actividaddpwa\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A59B4D0E-4CFA-1EBD-B8CC-8BFC59A25775}|ActividadDPWA\\ActividadDPWA.csproj|c:\\users\\mahh3\\source\\repos\\actividaddpwa\\actividaddpwa\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A59B4D0E-4CFA-1EBD-B8CC-8BFC59A25775}|ActividadDPWA\\ActividadDPWA.csproj|solutionrelative:actividaddpwa\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\mahh3\\source\\repos\\ActividadDPWA\\ActividadDPWA\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "ActividadDPWA\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\mahh3\\source\\repos\\ActividadDPWA\\ActividadDPWA\\Models\\Usuario.cs",
+              "RelativeToolTip": "ActividadDPWA\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T22:11:12.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Paquete.cs",
+              "DocumentMoniker": "C:\\Users\\mahh3\\source\\repos\\ActividadDPWA\\ActividadDPWA\\Models\\Paquete.cs",
+              "RelativeDocumentMoniker": "ActividadDPWA\\Models\\Paquete.cs",
+              "ToolTip": "C:\\Users\\mahh3\\source\\repos\\ActividadDPWA\\ActividadDPWA\\Models\\Paquete.cs",
+              "RelativeToolTip": "ActividadDPWA\\Models\\Paquete.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T17:19:47.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EstadoEnvio.cs",
+              "DocumentMoniker": "C:\\Users\\mahh3\\source\\repos\\ActividadDPWA\\ActividadDPWA\\Models\\EstadoEnvio.cs",
+              "RelativeDocumentMoniker": "ActividadDPWA\\Models\\EstadoEnvio.cs",
+              "ToolTip": "C:\\Users\\mahh3\\source\\repos\\ActividadDPWA\\ActividadDPWA\\Models\\EstadoEnvio.cs",
+              "RelativeToolTip": "ActividadDPWA\\Models\\EstadoEnvio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T17:19:13.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Sucursal.cs",
+              "DocumentMoniker": "C:\\Users\\mahh3\\source\\repos\\ActividadDPWA\\ActividadDPWA\\Models\\Sucursal.cs",
+              "RelativeDocumentMoniker": "ActividadDPWA\\Models\\Sucursal.cs",
+              "ToolTip": "C:\\Users\\mahh3\\source\\repos\\ActividadDPWA\\ActividadDPWA\\Models\\Sucursal.cs",
+              "RelativeToolTip": "ActividadDPWA\\Models\\Sucursal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T22:11:37.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\mahh3\\source\\repos\\ActividadDPWA\\ActividadDPWA\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ActividadDPWA\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\mahh3\\source\\repos\\ActividadDPWA\\ActividadDPWA\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ActividadDPWA\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T20:45:52.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Envio.cs",
+              "DocumentMoniker": "C:\\Users\\mahh3\\source\\repos\\ActividadDPWA\\ActividadDPWA\\Models\\Envio.cs",
+              "RelativeDocumentMoniker": "ActividadDPWA\\Models\\Envio.cs",
+              "ToolTip": "C:\\Users\\mahh3\\source\\repos\\ActividadDPWA\\ActividadDPWA\\Models\\Envio.cs",
+              "RelativeToolTip": "ActividadDPWA\\Models\\Envio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T17:10:50.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Destinatario.cs",
+              "DocumentMoniker": "C:\\Users\\mahh3\\source\\repos\\ActividadDPWA\\ActividadDPWA\\Models\\Destinatario.cs",
+              "RelativeDocumentMoniker": "ActividadDPWA\\Models\\Destinatario.cs",
+              "ToolTip": "C:\\Users\\mahh3\\source\\repos\\ActividadDPWA\\ActividadDPWA\\Models\\Destinatario.cs",
+              "RelativeToolTip": "ActividadDPWA\\Models\\Destinatario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T17:13:29.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Cobro.cs",
+              "DocumentMoniker": "C:\\Users\\mahh3\\source\\repos\\ActividadDPWA\\ActividadDPWA\\Models\\Cobro.cs",
+              "RelativeDocumentMoniker": "ActividadDPWA\\Models\\Cobro.cs",
+              "ToolTip": "C:\\Users\\mahh3\\source\\repos\\ActividadDPWA\\ActividadDPWA\\Models\\Cobro.cs",
+              "RelativeToolTip": "ActividadDPWA\\Models\\Cobro.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAwwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T22:12:02.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Auditoria.cs",
+              "DocumentMoniker": "C:\\Users\\mahh3\\source\\repos\\ActividadDPWA\\ActividadDPWA\\Models\\Auditoria.cs",
+              "RelativeDocumentMoniker": "ActividadDPWA\\Models\\Auditoria.cs",
+              "ToolTip": "C:\\Users\\mahh3\\source\\repos\\ActividadDPWA\\ActividadDPWA\\Models\\Auditoria.cs",
+              "RelativeToolTip": "ActividadDPWA\\Models\\Auditoria.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T22:12:17.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mahh3\\source\\repos\\ActividadDPWA\\ActividadDPWA\\Program.cs",
+              "RelativeDocumentMoniker": "ActividadDPWA\\Program.cs",
+              "ToolTip": "C:\\Users\\mahh3\\source\\repos\\ActividadDPWA\\ActividadDPWA\\Program.cs",
+              "RelativeToolTip": "ActividadDPWA\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T17:31:43.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\mahh3\\source\\repos\\ActividadDPWA\\ActividadDPWA\\appsettings.json",
+              "RelativeDocumentMoniker": "ActividadDPWA\\appsettings.json",
+              "ToolTip": "C:\\Users\\mahh3\\source\\repos\\ActividadDPWA\\ActividadDPWA\\appsettings.json",
+              "RelativeToolTip": "ActividadDPWA\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-19T17:26:27.857Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
